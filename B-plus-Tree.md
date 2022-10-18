@@ -7,3 +7,5 @@
 
 ### 인덱스알고리즘
 ![image](https://user-images.githubusercontent.com/41179265/196315589-eddba6da-a97c-4c86-863c-5018d594a7a9.png)
+![image](https://user-images.githubusercontent.com/41179265/196315674-6bb2ab73-a675-425d-8801-f5af5180f304.png)
+출처: https://youtu.be/edpYzFgHbqs
