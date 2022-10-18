@@ -4,3 +4,6 @@
 **조회**의 성능을 높일 수 있지만  
 **쓰기나 갱신의 성능을 낮춘다**  
 이 균형을 맞추는것이 중요함
+
+### 인덱스알고리즘
+![image](https://user-images.githubusercontent.com/41179265/196315589-eddba6da-a97c-4c86-863c-5018d594a7a9.png)
